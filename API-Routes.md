@@ -1,6 +1,6 @@
 # `API Routes`
 
-## Session Routes
+## Session 
    -  `signup`
        - **POST** signs up a new user
    -  `login`
@@ -8,7 +8,7 @@
    -  `logout`
        - **GET** logs a user out
 
-## Profile Route
+## Profile 
    - `users/`
         - **GET** a list of users
         - **POST** create a user
