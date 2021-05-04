@@ -66,3 +66,12 @@
   * `user_id` references `Users` table
   * `followee_id` references `Users` table
 
+# `Skillss`
+| Column name | Data type | Details |
+| ----------- | --------- | ------- |
+| id          | Integer   | not null, primary key |
+| user_id | Integer   | not null , foreign key |
+| skill_name      | String   | 
+| created_at  | Datetime  | not null |
+| updated_at  | Datetime  | not null |
+
