@@ -1,22 +1,18 @@
-/
-Splash page
 
-/login
-login
+## Splash page _`/`_
+- Join Now button
+   - `takes you to a signup form modal`
+-  Sign In button
+   - `takes you to a signin form modal`
 
-/signup
-signup
+## Feed _`/home`_
+- Displays all posts
 
-/logout
-logout
+## Profile _`/profile/:id `_
+- `any user profile`
 
-/profile
-
-/profile/:id
-detailed friend display
-
-/explore
-display all users
+## Network _`/explore`_
+- `Displays all posts`
 
 
 
@@ -27,7 +23,7 @@ display all users
 
 
 
-
+#### _**ignore below**_....
 
 
 ## Home Page
