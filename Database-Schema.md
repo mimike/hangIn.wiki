@@ -66,7 +66,7 @@
   * `user_id` references `Users` table
   * `followee_id` references `Users` table
 
-# `Skillss`
+# `Skills`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
