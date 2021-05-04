@@ -6,7 +6,9 @@
    - `takes you to a signin form modal`
 
 ## Feed _`/home`_
-- `Displays all posts`
+- `Display user's profile tile`
+- `Add a photo/text`
+- `Displays all posts` 
 
 ## Profile _`/profile/:id `_
 - `any user profile`
