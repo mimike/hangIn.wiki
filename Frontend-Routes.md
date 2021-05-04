@@ -1,4 +1,37 @@
+/
+Splash page
+
+/login
+login
+
+/signup
+signup
+
+/logout
+logout
+
+/profile
+
+/profile/:id
+detailed friend display
+
+/explore
+display all users
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Home Page
+
 * Nav bar component
   -  Search bar
   -  Displays a row Home, Network, Gigs and Me (dropdown)
