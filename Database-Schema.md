@@ -1,1 +1,1 @@
-![my schem!](https://github.com/mimike/hangIn/public/images/schema.png)
+![my schema](https://github.com/mimike/hangIn/tree/main/public/images/schema.png)
