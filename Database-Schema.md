@@ -45,8 +45,8 @@
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
-| post_id      | Integer   | not null , foreign key |
 | author_id      | Integer   | not null, foreign key |
+| post_id      | Integer   | not null , foreign key |
 | comment_text     | String    | not null |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
@@ -74,4 +74,5 @@
 | skill_name      | String   | 
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
+   * `user_id` references `Users` table
 
