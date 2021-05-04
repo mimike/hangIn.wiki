@@ -25,13 +25,18 @@
 ## Search
   - `search`
 
+
 ## Posts
   - `posts`
       - **GET** all posts
       - **POST** creates either a text post or a photo (AWS) post with caption
-  - `/posts/:id`
+  - `posts/:id`
       - **PATCH** a post
       - **DELETE** a post
+  - `posts/:id/like`
+      - **POST** adds a like to a post
+  - `posts/like/:id`
+      - **DELETE** deletes a like to a post
 
 ## Comments
   - `posts/:id/comments`
