@@ -7,7 +7,7 @@
 
 ## Feed _`/home`_
 - `Display user's profile tile`
-- `Add a photo/text`
+- `Share a post (photo/text)`
 - `Displays all posts` 
 
 ## Profile _`/profile/:id `_
