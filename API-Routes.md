@@ -18,10 +18,6 @@
     - **PATCH** user's profile  by id
     - **DELETE** user's profile by id
 
-## Network
-   - `explore`
-      - **GET** gets all users
-      <!-- (is this the same as users GET?) -->
 
 ## Posts
   - `posts`
@@ -39,14 +35,14 @@
   - `posts/:id/comments`
     - **POST** creates a comment on a post
 
-   - `posts/:id/comments/:comment_id`
+   - `comments/:comment_id`
       - **PATCH** a single comment
       - **DELETE** a single comment
 
 ## Post Likes
-  - `/:id/like`
-      - **POST** adds a like to a post
-  - `/like/:id`
+  - `posts/:id/likes`      
+       - **POST** adds a like to a post
+  - `likes/:id`
       - **DELETE** deletes a like to a post
 ## Skills
   - `skills`
