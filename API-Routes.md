@@ -26,6 +26,13 @@ PROFILE PAGE
 
 # `API Routes`
 
+## User Routes
+   -  `/signup`
+       - **POST** signs up a new user
+   -  `/login`
+       - **POST** logs a user in
+   -  `/logout`
+       - **GET** logs a user out
 ## Profile Route
 
    - `users/`
@@ -37,13 +44,7 @@ PROFILE PAGE
     - **PATCH** user by id
     - **DELETE** user by id
 
-## User Routes
-   -  `/signup`
-       - **POST** signs up a new user
-   -  `/login`
-       - **POST** logs a user in
-   -  `/logout`
-       - **GET** logs a user out
+
 
 ## Network
    - `/network`
