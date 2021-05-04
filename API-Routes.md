@@ -53,15 +53,6 @@
       - **PATCH** a skill
       - **DELETE** a skill
 
-HOME PAGE
-* Nav bar component
-  -  Search bar
-  -  Displays a row Home, Network, Gigs and Me (dropdown)
 
-FEED PAGE
-* Nav bar component
-  -  Search bar
-
-* shows all the posts a user follows before posts from non-followers
 
 
