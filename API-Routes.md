@@ -1,3 +1,58 @@
+# `API Routes`
+## Session Routes
+   -  `signup`
+       - **POST** signs up a new user
+   -  `login`
+       - **POST** logs a user in
+   -  `logout`
+       - **GET** logs a user out
+
+## Profile Route
+   - `users/`
+        - **GET** a list of users
+        - **POST** create a user
+
+  - `users/:id`
+    - **GET** user's profile by id
+    - **PATCH** user's profile  by id
+    - **DELETE** user's profile by id
+
+## Network
+   - `explore`
+      - **GET** gets all users
+      <!-- (is this the same as users GET?) -->
+
+## Search
+  - `search`
+
+## Posts
+  - `posts`
+      - **GET** all posts
+      - **POST** creates a post
+  - `/posts/:id`
+      - **PATCH** a post
+      - **DELETE** a post
+
+## Comments
+  - `posts/:id/comments`
+    - **POST** creates a comment on a post
+
+   - `posts/:id/comments/:comment_id`
+      - **PATCH** a single comment
+      - **DELETE** a single comment
+
+## Post Likes
+  - `/:id/like`
+      - **POST** adds a like to a post
+  - `/like/:id`
+      - **DELETE** deletes a like to a post
+## Skills
+  - `skills`
+      - **POST** creates a skill
+  - `/skills/:id`
+      - **PATCH** a skill
+      - **DELETE** a skill
+
 HOME PAGE
 * Nav bar component
   -  Search bar
@@ -22,40 +77,3 @@ PROFILE PAGE
 * Contact (email, website, social media links)
 * Favorite Experience
 * Latest Activity (gets a list of all their posts)
-
-
-# `API Routes`
-
-## User Routes
-   -  `/signup`
-       - **POST** signs up a new user
-   -  `/login`
-       - **POST** logs a user in
-   -  `/logout`
-       - **GET** logs a user out
-## Profile Route
-
-   - `users/`
-        - **GET** a list of users
-        - **POST** create a user
-
-  - `users/:id`
-    - **GET** user by id
-    - **PATCH** user by id
-    - **DELETE** user by id
-
-
-
-## Network
-   - `/network`
-      - **GET** gets all users
-
-
-## API/USERS
-   - `/user`
-    - **GET** gets a list of users
-
-  - `/user/:id`
-    - **GET** get a single user
-    - **PATCH** edit
-    - **DELETE** delete
