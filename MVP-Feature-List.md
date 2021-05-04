@@ -30,3 +30,10 @@ HangIn is a professional community site for aerialists where users can create a 
 8. Bonus features
 * Search by skill and location.
 * Messaging
+
+MVP:
+* Account creation
+* Profile creation
+* Search by name
+* Network page 
+
