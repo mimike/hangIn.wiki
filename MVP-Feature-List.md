@@ -1,4 +1,3 @@
-## HangIn is a professional community site for aerialists where users can create a profile, find other aerialists and post articles and photos to the feed page.
 
 1. Account creation, log in, log out, guest/demo login
 *  Users can sign up, log in, and log out
