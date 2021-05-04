@@ -6,7 +6,7 @@
    - `takes you to a signin form modal`
 
 ## Feed _`/home`_
-- Displays all posts
+- `Displays all posts`
 
 ## Profile _`/profile/:id `_
 - `any user profile`
