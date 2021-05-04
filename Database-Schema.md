@@ -4,10 +4,14 @@
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
-| username    | String    | not null |
 | email       | String    | not null,  unique |
-| avatar_url  | String   |          |
+| first_name    | String    | not null |
+| last_name    | String    | not null |
 | hashed_password | String | not null|
+| city    | String    | not null |
+| state   | String    | not null |
+| headline      | String    | 
+| avatar_url  | String   |          |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
 
@@ -17,12 +21,12 @@
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
-| photo_url    | String    | not null |
-| user_id      | Integer   | not null, foreign key |
-| caption     | String    | not null |
+| author_id      | Integer   | not null, foreign key |
+| media_url    | String    | not null |
+| text_body    | String    | not null |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
-  * `user_id` references `Users` table
+  * `author_id` references `Users` table
 
 
 
@@ -34,18 +38,7 @@
 | post_id      | Integer   | not null,  foreign key |
   * `user_id` references `Users` table
   * `post_id` references `Posts` table
-
-
-# `CommentLikes`
-| Column name | Data type | Details |
-| ----------- | --------- | ------- |
-| id          | Integer   | not null, primary key |
-| user_id      | Integer   | not null, foreign key |
-| comment_id   | Integer   | not null,  foreign key |
-  * `user_id` references `Users` table
-  * `comment_id` references `Comments` table
  
-
 
 
 # `Comments`
@@ -53,8 +46,8 @@
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
 | post_id      | Integer   | not null , foreign key |
-| user_id      | Integer   | not null, foreign key |
-| comment     | String    | not null |
+| author_id      | Integer   | not null, foreign key |
+| comment_text     | String    | not null |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
   * `user_id` references `Users` table
@@ -66,10 +59,10 @@
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
-| followingId | Integer   | not null , foreign key |
-| userId      | Integer   | not null, foreign key |
+| followee_id | Integer   | not null , foreign key |
+| user_id      | Integer   | not null, foreign key |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
-  * `userId` references `Users` table
-  * `followingId` references `Users` table
+  * `user_id` references `Users` table
+  * `followee_id` references `Users` table
 
