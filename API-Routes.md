@@ -49,7 +49,7 @@
 ## Skills
   - `skills`
       - **POST** creates a skill
-  - `/skills/:id`
+  - `skills/:id`
       - **PATCH** a skill
       - **DELETE** a skill
 
