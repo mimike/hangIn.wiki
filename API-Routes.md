@@ -28,7 +28,7 @@
 ## Posts
   - `posts`
       - **GET** all posts
-      - **POST** creates a post
+      - **POST** creates either a text post or a photo (AWS) post with caption
   - `/posts/:id`
       - **PATCH** a post
       - **DELETE** a post
