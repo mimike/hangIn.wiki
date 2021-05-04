@@ -14,7 +14,7 @@
 - `any user profile`
 
 ## Network _`/explore`_
-- `Displays all posts`
+- `Displays all users`
 
 
 
