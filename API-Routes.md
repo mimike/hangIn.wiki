@@ -65,15 +65,3 @@ FEED PAGE
 * shows all the posts a user follows before posts from non-followers
 
 
-PROFILE PAGE
-* Nav bar component
-  -  Search bar
-
-* Cover photo
-* Profile Photo
-* Headline
-* About
-* Skills
-* Contact (email, website, social media links)
-* Favorite Experience
-* Latest Activity (gets a list of all their posts)
