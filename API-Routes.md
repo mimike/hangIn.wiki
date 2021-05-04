@@ -1,4 +1,5 @@
 # `API Routes`
+
 ## Session Routes
    -  `signup`
        - **POST** signs up a new user
@@ -21,10 +22,6 @@
    - `explore`
       - **GET** gets all users
       <!-- (is this the same as users GET?) -->
-
-## Search
-  - `search`
-
 
 ## Posts
   - `posts`
@@ -58,6 +55,6 @@
       - **PATCH** a skill
       - **DELETE** a skill
 
-
-
+## Search
+  - `search`
 
